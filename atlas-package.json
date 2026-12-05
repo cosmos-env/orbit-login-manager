@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "com.cosmos.orbit-login-manager",
+  "name": "Orbit Login Manager",
+  "version": "0.1.0",
+  "kind": "app",
+  "appDir": "app",
+  "summary": "A Ly-inspired ASCII black-hole login manager for Cosmos.",
+  "description": "Single-package Atlas repo. `app/` is a self-contained preview; the Solid component itself is imported as @cosmos/orbit-login-manager.",
+  "author": "Cosmos Project",
+  "license": "MIT",
+  "tags": ["system", "login", "ascii"],
+  "entry": "index.html",
+  "permissions": []
+}

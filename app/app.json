@@ -1,0 +1,10 @@
+{
+  "id": "com.cosmos.orbit-login-manager",
+  "name": "Orbit Login Manager",
+  "version": "0.1.0",
+  "kind": "app",
+  "entry": "index.html",
+  "summary": "A Ly-inspired ASCII black-hole login manager for Cosmos.",
+  "author": "Cosmos Project",
+  "license": "MIT"
+}
